@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9f9f9;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* --- Encabezado --- */
+header {
+  background: #4d8156;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1rem;
+  color: #dcdcdc;
+}
+
+/* --- Menú de navegación --- */
+nav {
+  background: #55d622;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: bold;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover {
+  color: #bbb;
+  border-bottom: 2px solid #bbb;
+}
+
+/* --- Secciones --- */
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+h2 {
+  color: #222;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 300px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* --- Caja de receta --- */
+.receta {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.receta h3 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.receta ul {
+  list-style: disc inside;
+  margin-bottom: 15px;
+}
+
+.receta p {
+  font-size: 0.95rem;
+  color: #555;
+}
